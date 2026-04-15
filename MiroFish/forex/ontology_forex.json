@@ -1,0 +1,106 @@
+{
+  "entity_types": [
+    {
+      "name": "CentralBank",
+      "description": "Banque centrale émettant de la politique monétaire et intervenant sur les marchés FX. Peut publier des déclarations officielles, relever/baisser les taux, intervenir directement sur le marché des changes.",
+      "examples": ["Federal Reserve", "BCE", "BoJ", "BoE", "SNB", "BoC", "RBA"]
+    },
+    {
+      "name": "InstitutionalTrader",
+      "description": "Grande banque d'investissement ou hedge fund avec capacité à déplacer le marché via des positions massives et des notes de recherche publiques.",
+      "examples": ["Goldman Sachs", "JP Morgan", "Deutsche Bank", "Morgan Stanley", "Citadel", "Millennium Management"]
+    },
+    {
+      "name": "MarketMaker",
+      "description": "Institution fournissant de la liquidité sur le marché FX, créant des spreads et potentiellement influençant les prix à court terme.",
+      "examples": ["Barclays FX Desk", "Citibank FX", "UBS FX Trading", "BNP Paribas FX"]
+    },
+    {
+      "name": "RetailTraderGroup",
+      "description": "Groupe de traders particuliers réagissant aux nouvelles et aux mouvements de prix. Représente le sentiment retail agrégé sur une paire.",
+      "examples": ["EUR/USD Retail Bulls", "USD/JPY Retail Bears", "Crypto-to-Forex Crowd"]
+    },
+    {
+      "name": "GovernmentAuthority",
+      "description": "Gouvernement ou ministère des finances pouvant influencer la politique économique et envoyer des signaux sur le taux de change.",
+      "examples": ["US Treasury", "Ministère des Finances Japonais", "Commission Européenne", "HM Treasury UK"]
+    },
+    {
+      "name": "FinancialMediaOutlet",
+      "description": "Source d'information financière influençant la perception du marché et amplifiant les mouvements de sentiment.",
+      "examples": ["Bloomberg", "Reuters", "Financial Times", "Wall Street Journal", "CNBC"]
+    },
+    {
+      "name": "EconomicIndicator",
+      "description": "Donnée macroéconomique publiée ayant un impact direct sur les paires Forex. Agit comme déclencheur de mouvement.",
+      "examples": ["US CPI", "NFP", "Fed Interest Rate Decision", "EUR PMI", "BoJ Rate Decision"]
+    },
+    {
+      "name": "GeopoliticalEvent",
+      "description": "Événement géopolitique ou politique créant de l'incertitude ou du risk-off/risk-on sur les marchés.",
+      "examples": ["US-China Trade War", "Ukraine Conflict", "French Elections", "Middle East Tensions"]
+    }
+  ],
+  "relation_types": [
+    {
+      "name": "SETS_POLICY_FOR",
+      "description": "Une banque centrale définit la politique monétaire pour une devise ou zone économique",
+      "source": "CentralBank",
+      "target": "CurrencyZone"
+    },
+    {
+      "name": "PUBLISHES_FORECAST_ON",
+      "description": "Un institutionnel publie une prévision directionnelle sur une paire Forex",
+      "source": "InstitutionalTrader",
+      "target": "ForexPair"
+    },
+    {
+      "name": "REACTS_TO",
+      "description": "Un agent réagit à un indicateur économique ou événement en ajustant ses positions",
+      "source": "InstitutionalTrader",
+      "target": "EconomicIndicator"
+    },
+    {
+      "name": "AMPLIFIES",
+      "description": "Un média financier amplifie l'impact d'un événement sur le sentiment de marché",
+      "source": "FinancialMediaOutlet",
+      "target": "GeopoliticalEvent"
+    },
+    {
+      "name": "COUNTERS",
+      "description": "Un agent prend une position opposée à un autre sur la même paire",
+      "source": "InstitutionalTrader",
+      "target": "RetailTraderGroup"
+    },
+    {
+      "name": "MONITORS",
+      "description": "Une banque centrale surveille un niveau de taux de change critique",
+      "source": "CentralBank",
+      "target": "ForexPair"
+    },
+    {
+      "name": "TRIGGERS_MOVE_ON",
+      "description": "Un indicateur économique déclenche un mouvement de prix sur une paire",
+      "source": "EconomicIndicator",
+      "target": "ForexPair"
+    },
+    {
+      "name": "CREATES_RISK_OFF",
+      "description": "Un événement géopolitique crée un mouvement risk-off vers les valeurs refuge",
+      "source": "GeopoliticalEvent",
+      "target": "CentralBank"
+    },
+    {
+      "name": "DIVERGES_FROM",
+      "description": "La politique d'une banque centrale diverge de celle d'une autre, créant un biais directionnel",
+      "source": "CentralBank",
+      "target": "CentralBank"
+    },
+    {
+      "name": "PROVIDES_LIQUIDITY_FOR",
+      "description": "Un market maker fournit de la liquidité sur une paire",
+      "source": "MarketMaker",
+      "target": "ForexPair"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "report_id": "mirofish_forex_weekly_20260409_153217",
+  "generated_at": "2026-04-09T15:32:17.385094Z",
+  "week": "2026-W15 (07 Apr 2026)",
+  "simulation_id": "sim_e7027c3aab52",
+  "methodology": {
+    "quant_weight": 0.7,
+    "social_weight": 0.3,
+    "quant_dimensions": [
+      "technical",
+      "momentum",
+      "cot",
+      "carry",
+      "macro_surp",
+      "crossasset",
+      "retail_inv"
+    ],
+    "social_source": "MiroFish OASIS multi-agent simulation (7 agents, 72h, ~26 posts extracted from SQLite)",
+    "data_source": "seed_forex.md — Fed/BCE/BoJ/BoE/SNB/BoC rates, CFTC COT, institutional notes GS/JPM/DB/MS"
+  },
+  "market_context": {
+    "dxy": 103.2,
+    "dxy_weekly_pct": -0.8,
+    "vix": 22.3,
+    "fear_greed": 38,
+    "fear_greed_label": "Fear",
+    "wti_oil": 68.0,
+    "key_events_this_week": [
+      "CPI USA Mars (Wed 09/04) — HIGH impact",
+      "BoE Decision + Minutes (Thu 10/04) — HIGH impact",
+      "Powell speech (Fri 11/04) — HIGH impact"
+    ],
+    "tail_risks": [
+      "CPI > 3.3% → USD rally, risk-off",
+      "BoJ surprise hike → violent JPY squeeze, ±3% move",
+      "China tariff retaliation escalation → AUD/USD < 0.62"
+    ]
+  },
+  "signals": [
+    {
+      "pair": "USD/JPY",
+      "spot": 148.3,
+      "weekly_pct": 0.3,
+      "quant_score": 0.3039,
+      "social_score": 0.6,
+      "social_confidence": 0.85,
+      "blended_score": 0.3927,
+      "direction": "STRONG_BULLISH",
+      "conviction": "MEDIUM",
+      "institutional_bias": -0.65,
+      "dimensions": {
+        "technical": 0.2,
+        "momentum": 0.2,
+        "cot": 0.6246,
+        "carry": 0.8,
+        "macro_surp": 0.2,
+        "crossasset": -0.3,
+        "retail_inv": -0.45
+      },
+      "dimension_weights": {
+        "technical": 0.18,
+        "momentum": 0.12,
+        "cot": 0.18,
+        "carry": 0.2,
+        "macro_surp": 0.15,
+        "crossasset": 0.12,
+        "retail_inv": 0.05
+      }
+    },
+    {
+      "pair": "AUD/USD",
+      "spot": 0.635,
+      "weekly_pct": -1.1,
+      "quant_score": -0.3362,
+      "social_score": -0.5,
+      "social_confidence": 0.6,
+      "blended_score": -0.3853,
+      "direction": "STRONG_BEARISH",
+      "conviction": "MEDIUM",
+      "institutional_bias": -0.5,
+      "dimensions": {
+        "technical": -0.3,
+        "momentum": -0.7333,
+        "cot": -0.2346,
+        "carry": -0.08,
+        "macro_surp": -0.55,
+        "crossasset": -0.55,
+        "retail_inv": 0.25
+      },
+      "dimension_weights": {
+        "technical": 0.18,
+        "momentum": 0.12,
+        "cot": 0.18,
+        "carry": 0.2,
+        "macro_surp": 0.15,
+        "crossasset": 0.12,
+        "retail_inv": 0.05
+      }
+    },
+    {
+      "pair": "GBP/USD",
+      "spot": 1.268,
+      "weekly_pct": -0.8,
+      "quant_score": -0.2314,
+      "social_score": -0.5,
+      "social_confidence": 0.65,
+      "blended_score": -0.312,
+      "direction": "BEARISH",
+      "conviction": "MEDIUM",
+      "institutional_bias": -0.55,
+      "dimensions": {
+        "technical": -0.35,
+        "momentum": -0.5333,
+        "cot": -0.1245,
+        "carry": -0.05,
+        "macro_surp": -0.45,
+        "crossasset": -0.1,
+        "retail_inv": 0.15
+      },
+      "dimension_weights": {
+        "technical": 0.18,
+        "momentum": 0.12,
+        "cot": 0.18,
+        "carry": 0.2,
+        "macro_surp": 0.15,
+        "crossasset": 0.12,
+        "retail_inv": 0.05
+      }
+    },
+    {
+      "pair": "USD/CAD",
+      "spot": 1.398,
+      "weekly_pct": 0.4,
+      "quant_score": 0.2701,
+      "social_score": 0.0,
+      "social_confidence": 0.3,
+      "blended_score": 0.1891,
+      "direction": "BULLISH",
+      "conviction": "LOW",
+      "institutional_bias": 0.2,
+      "dimensions": {
+        "technical": 0.15,
+        "momentum": 0.2667,
+        "cot": 0.3479,
+        "carry": 0.35,
+        "macro_surp": 0.3,
+        "crossasset": 0.3,
+        "retail_inv": -0.05
+      },
+      "dimension_weights": {
+        "technical": 0.18,
+        "momentum": 0.12,
+        "cot": 0.18,
+        "carry": 0.2,
+        "macro_surp": 0.15,
+        "crossasset": 0.12,
+        "retail_inv": 0.05
+      }
+    },
+    {
+      "pair": "USD/CHF",
+      "spot": 0.902,
+      "weekly_pct": -0.6,
+      "quant_score": 0.0874,
+      "social_score": 0.0,
+      "social_confidence": 0.35,
+      "blended_score": 0.0612,
+      "direction": "NEUTRAL",
+      "conviction": "LOW",
+      "institutional_bias": -0.15,
+      "dimensions": {
+        "technical": 0.1,
+        "momentum": -0.4,
+        "cot": -0.0812,
+        "carry": 0.85,
+        "macro_surp": 0.1,
+        "crossasset": -0.4,
+        "retail_inv": -0.1
+      },
+      "dimension_weights": {
+        "technical": 0.18,
+        "momentum": 0.12,
+        "cot": 0.18,
+        "carry": 0.2,
+        "macro_surp": 0.15,
+        "crossasset": 0.12,
+        "retail_inv": 0.05
+      }
+    },
+    {
+      "pair": "EUR/USD",
+      "spot": 1.085,
+      "weekly_pct": 0.5,
+      "quant_score": 0.0484,
+      "social_score": -0.1,
+      "social_confidence": 0.72,
+      "blended_score": 0.0039,
+      "direction": "NEUTRAL",
+      "conviction": "LOW",
+      "institutional_bias": 0.25,
+      "dimensions": {
+        "technical": 0.15,
+        "momentum": 0.3333,
+        "cot": 0.4523,
+        "carry": -0.45,
+        "macro_surp": -0.3,
+        "crossasset": 0.25,
+        "retail_inv": 0.1
+      },
+      "dimension_weights": {
+        "technical": 0.18,
+        "momentum": 0.12,
+        "cot": 0.18,
+        "carry": 0.2,
+        "macro_surp": 0.15,
+        "crossasset": 0.12,
+        "retail_inv": 0.05
+      }
+    }
+  ],
+  "top_trade_ideas": [
+    {
+      "trade": "LONG USD / SHORT JPY",
+      "pair": "USD/JPY",
+      "blended_score": 0.3927,
+      "conviction": "MEDIUM",
+      "rationale": "JPM 'sell rally' strategy — BoJ normalization underpriced by market. Record COT short JPY (89k contracts since 2007) = extreme crowded trade = reversal risk. Citadel/Millennium puts up 340%. Shunto wages +5.2% record. Social sim: +0.60 bullish USD/JPY (BoJ dovish narratives dominating short-term). Blended: 0.393 — near 150 intervention zone adds asymmetric risk.",
+      "entry": 148.3,
+      "tp": 145.0,
+      "sl": 150.5,
+      "tp_sl_basis": "JPM fade, support 145, BoJ intervention 150"
+    },
+    {
+      "trade": "SHORT AUD / LONG USD",
+      "pair": "AUD/USD",
+      "blended_score": -0.3853,
+      "conviction": "MEDIUM",
+      "rationale": "China 60% tariffs (April 2026) = direct AUD headwind (China = primary AU export destination). MS target 0.6200. COT: -23k short AUD. Risk-off + VIX elevated. Social sim: -0.50 bearish (tariff risk + risk-off mentioned). Score: -0.385.",
+      "entry": 0.635,
+      "tp": 0.62,
+      "sl": 0.648,
+      "tp_sl_basis": "MS target 0.62, risk-off theme"
+    },
+    {
+      "trade": "SHORT GBP / LONG USD",
+      "pair": "GBP/USD",
+      "blended_score": -0.312,
+      "conviction": "MEDIUM",
+      "rationale": "Bearish GBP consensus: DB target 1.2400, ING explicit bearish call in MiroFish sim. Stagflation risk (CPI 3.1%, GDP +0.1%). BoE decision Thursday = key. COT: -12k short GBP contracts. Social sim: -0.50 bearish (ING explicit). Score: -0.312.",
+      "entry": 1.268,
+      "tp": 1.245,
+      "sl": 1.275,
+      "tp_sl_basis": "DB target 1.2400, resistance 1.2750"
+    }
+  ]
+}

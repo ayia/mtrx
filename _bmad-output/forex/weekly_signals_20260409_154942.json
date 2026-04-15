@@ -1,0 +1,189 @@
+{
+  "report_id": "mirofish_forex_live_20260409_154942",
+  "generated_at": "2026-04-09T15:49:45.367385Z",
+  "week": "Week 15 - 09 Apr 2026",
+  "methodology": {
+    "quant_weight": 0.65,
+    "social_weight": 0.35,
+    "quant_engine": "signal_engine.compute_quant_score (7 dimensions)",
+    "social_source": "MiroFish OASIS sim sim_e7027c3aab52 (hardcoded from last run)",
+    "price_source": "yfinance (live)",
+    "cot_source": "cot_fetcher (CFTC)",
+    "cross_asset": "crossasset_fetcher (yfinance)"
+  },
+  "market_context": {
+    "dxy": 98.805,
+    "dxy_trend_5d": "falling",
+    "vix": 20.27,
+    "gold": 4817.2002,
+    "sp500": 6836.25,
+    "us10y": 4.295,
+    "risk_environment": "risk_on"
+  },
+  "signals": {
+    "EURUSD": {
+      "current_price": 1.17055,
+      "trend": "bullish",
+      "rsi14": 60.1,
+      "ema20": 1.15881,
+      "ema50": 1.16344,
+      "ema200": 1.16679,
+      "final_score": 0.0484,
+      "quant_score": 0.1283,
+      "social_score": -0.1,
+      "direction": "neutral",
+      "strength": "weak",
+      "confidence": 2.9,
+      "dimensions": {
+        "technical": 0.6,
+        "momentum": -0.135,
+        "cot": 0.0,
+        "carry": -0.25,
+        "macro_surp": -0.464,
+        "crossasset": 1.0,
+        "retail_inv": -0.0
+      }
+    },
+    "GBPUSD": {
+      "current_price": 1.34387,
+      "trend": "bullish",
+      "rsi14": 50.7,
+      "ema20": 1.33288,
+      "ema50": 1.33921,
+      "ema200": 1.34404,
+      "final_score": -0.0605,
+      "quant_score": 0.1761,
+      "social_score": -0.5,
+      "direction": "neutral",
+      "strength": "weak",
+      "confidence": 3.6,
+      "dimensions": {
+        "technical": 0.6,
+        "momentum": 0.017,
+        "cot": 0.0,
+        "carry": 0.0,
+        "macro_surp": -0.464,
+        "crossasset": 1.0,
+        "retail_inv": -0.0
+      }
+    },
+    "USDJPY": {
+      "current_price": 158.89,
+      "trend": "strongly_bullish",
+      "rsi14": 56.1,
+      "ema20": 158.8821,
+      "ema50": 157.92707,
+      "ema200": 157.08989,
+      "final_score": 0.4013,
+      "quant_score": 0.2944,
+      "social_score": 0.6,
+      "direction": "bullish",
+      "strength": "moderate",
+      "confidence": 52.2,
+      "dimensions": {
+        "technical": 1.0,
+        "momentum": -0.081,
+        "cot": -0.0,
+        "carry": 1.0,
+        "macro_surp": 0.464,
+        "crossasset": -0.4,
+        "retail_inv": -0.0
+      }
+    },
+    "USDCHF": {
+      "current_price": 0.78921,
+      "trend": "neutral",
+      "rsi14": 50.62,
+      "ema20": 0.79155,
+      "ema50": 0.78761,
+      "ema200": 0.79188,
+      "final_score": 0.0473,
+      "quant_score": 0.0728,
+      "social_score": 0.0,
+      "direction": "neutral",
+      "strength": "weak",
+      "confidence": 3.8,
+      "dimensions": {
+        "technical": 0.0,
+        "momentum": -0.024,
+        "cot": -0.0,
+        "carry": 0.7,
+        "macro_surp": 0.464,
+        "crossasset": -0.4,
+        "retail_inv": -0.0
+      }
+    },
+    "AUDUSD": {
+      "current_price": 0.70802,
+      "trend": "strongly_bullish",
+      "rsi14": 49.92,
+      "ema20": 0.69802,
+      "ema50": 0.69708,
+      "ema200": 0.68343,
+      "final_score": -0.0213,
+      "quant_score": 0.2365,
+      "social_score": -0.5,
+      "direction": "neutral",
+      "strength": "weak",
+      "confidence": 1.3,
+      "dimensions": {
+        "technical": 1.0,
+        "momentum": 0.006,
+        "cot": 0.0,
+        "carry": -0.18,
+        "macro_surp": -0.464,
+        "crossasset": 1.0,
+        "retail_inv": -0.0
+      }
+    },
+    "USDCAD": {
+      "current_price": 1.38145,
+      "trend": "neutral",
+      "rsi14": 57.92,
+      "ema20": 1.38164,
+      "ema50": 1.37657,
+      "ema200": 1.3801,
+      "final_score": -0.0786,
+      "quant_score": -0.1208,
+      "social_score": 0.0,
+      "direction": "neutral",
+      "strength": "weak",
+      "confidence": 6.3,
+      "dimensions": {
+        "technical": 0.0,
+        "momentum": -0.139,
+        "cot": -0.0,
+        "carry": 0.05,
+        "macro_surp": -0.05,
+        "crossasset": -1.0,
+        "retail_inv": -0.0
+      }
+    }
+  },
+  "trade_ideas": [
+    {
+      "pair": "USDJPY",
+      "trade": "LONG USD/JPY",
+      "direction": "bullish",
+      "strength": "moderate",
+      "final_score": 0.4013,
+      "quant_score": 0.2944,
+      "social_score": 0.6,
+      "confidence": 52.2,
+      "entry": 158.89,
+      "sl": 157.927,
+      "tp": 160.816,
+      "risk_pct": 0.606,
+      "rr": 2.0,
+      "dimensions": {
+        "technical": 1.0,
+        "momentum": -0.081,
+        "cot": -0.0,
+        "carry": 1.0,
+        "macro_surp": 0.464,
+        "crossasset": -0.4,
+        "retail_inv": -0.0
+      }
+    }
+  ]
+}
